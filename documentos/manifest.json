@@ -1,0 +1,22 @@
+{
+  "Politica_Viaticos_2021.pdf": {
+    "version": "2021",
+    "estado": "obsoleto",
+    "rol_permitido": "general"
+  },
+  "Politica_Viaticos_2024.pdf": {
+    "version": "2024",
+    "estado": "vigente",
+    "rol_permitido": "general"
+  },
+  "Tabulador_Salarial_2024.pdf": {
+    "version": "2024",
+    "estado": "vigente",
+    "rol_permitido": "rrhh"
+  },
+  "Politica_Viaticos_Escaneada.pdf": {
+    "version": "2024",
+    "estado": "vigente",
+    "rol_permitido": "general"
+  }
+}

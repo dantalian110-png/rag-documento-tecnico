@@ -1,0 +1,58 @@
+{
+  "reglamento_construcciones_cdmx_2024-05-08.pdf": {
+    "version": "2024-05-08",
+    "estado": "obsoleto",
+    "rol_permitido": "general",
+    "titulo": "Reglamento de Construcciones para el Distrito Federal (reforma GOCDMX 08/05/2024)",
+    "emisor": "Gobierno de la Ciudad de México (copia PAOT)",
+    "url": "https://paot.org.mx/centro/reglamentos/df/pdf/2024/RGTO_CONSTRUCCIONES_08_05_2024.pdf",
+    "url_verificada": true,
+    "bytes": 1331987,
+    "sha256": "4583e8fc6c19a02561d5519c95cd106447489ba1be6b5f188356e482aad964ba"
+  },
+  "reglamento_construcciones_cdmx_2024-10-04.pdf": {
+    "version": "2024-10-04",
+    "estado": "vigente",
+    "rol_permitido": "general",
+    "titulo": "Reglamento de Construcciones para el Distrito Federal (reforma GOCDMX 04/10/2024)",
+    "emisor": "Gobierno de la Ciudad de México (copia PAOT)",
+    "url": "https://paot.org.mx/centro/reglamentos/df/pdf/2024/RGTO_CONSTRUCCIONES_04_10_2024.pdf",
+    "url_verificada": true,
+    "bytes": 1266956,
+    "sha256": "efad34570da9477e9b2522de9a471cb481ab03cb85f53b0ec09ff4139c0c73f4"
+  },
+  "zumpango_manual_obras_publicas.pdf": {
+    "version": "2025-04",
+    "estado": "vigente",
+    "rol_permitido": "general",
+    "titulo": "Manual de Procedimientos de la Dirección de Obras Públicas, Zumpango, Edo. de México",
+    "emisor": "H. Ayuntamiento de Zumpango",
+    "url": "https://zumpango.gob.mx/documentos/manuales/procedimiento/MANUAL%20DE%20PROCEDIMIENTOS%20DE%20LA%20DIRECCIO%CC%81N%20DE%20OBRAS%20PU%CC%81BLICAS.pdf",
+    "url_verificada": true,
+    "bytes": 4806395,
+    "sha256": "7941efca2faacddfa94079b48bde18abc3004d5a6ba2c0175121bd259136fcd5"
+  },
+  "tepetlixpa_manual_obras_publicas.pdf": {
+    "version": "2025-09",
+    "estado": "vigente",
+    "rol_permitido": "general",
+    "titulo": "Manual de Procedimientos de la Dirección de Obras Públicas, Tepetlixpa, Edo. de México",
+    "emisor": "H. Ayuntamiento de Tepetlixpa",
+    "url": "https://tepetlixpa.gob.mx/contenidos/tepetlixpa/docs/206_19-manual-de-procedimientos-de-la-direccion-de-obras-publicas_25117151342.pdf",
+    "url_verificada": true,
+    "bytes": 3112046,
+    "sha256": "c3f3ddd5e94519fabb74b2d69c822ceb742fab1231f3aa1fbfb6dff44692df96"
+  },
+  "plan_estrategico_mic_shcp.pdf": {
+    "version": "2019-03",
+    "estado": "vigente",
+    "rol_permitido": "general",
+    "titulo": "Estrategia para la implementación del Modelado de Información de la Construcción (MIC) en México",
+    "emisor": "SHCP, Unidad de Inversiones (copia en globalbim.org)",
+    "url": "https://www.globalbim.org/wp-content/uploads/2024/01/Plan_estrategico_MIC-2.pdf",
+    "url_verificada": false,
+    "nota": "URL de un espejo de terceros (globalbim.org), no de un sitio oficial gob.mx/SHCP; sin verificar. Comprobado el 2026-10-11 con verificación TLS activa: 'www.globalbim.org' falla con CERTIFICATE_VERIFY_FAILED (hostname mismatch: el certificado no es válido para ese host) y la misma ruta sin 'www.' (globalbim.org) responde 404. No se desactiva la verificación de certificados: obtener este PDF con 'descargar_documentos.py --desde CARPETA' o reemplazar por una URL oficial. El sha256 es el de la copia local de referencia: si lo descargado no coincide, se descarta.",
+    "bytes": 750829,
+    "sha256": "c4955d52eae7a6f76a8d242c8aa2e8f85038509c7118219bc3802f235d1085cc"
+  }
+}

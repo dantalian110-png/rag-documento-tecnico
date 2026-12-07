@@ -1,0 +1,12 @@
+chromadb
+pdfplumber
+pypdfium2
+pytesseract
+pillow
+numpy
+reportlab
+sentence-transformers
+gradio
+google-genai
+python-dotenv
+anthropic

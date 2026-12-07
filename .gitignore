@@ -1,0 +1,15 @@
+# Índices vectoriales (se regeneran con indexar.py): chroma_db/ = ficticio, chroma_db_real/ = real
+chroma_db*/
+logs/
+app_run.log
+__pycache__/
+*.pyc
+.env
+# Entorno virtual
+.venv/
+# Documentos que no se publican
+PROPUESTA.md
+*.zip
+# PDF reales: no se publican; descargarlos con descargar_documentos.py (verifica SHA-256). Fuentes en README.
+documentos/reales/
+*.part
